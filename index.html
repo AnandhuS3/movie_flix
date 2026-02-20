@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix - Your Ultimate Movie Destination</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <span>MovieFlix</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#trending">Trending</a></li>
+                <li><a href="#genres">Genres</a></li>
+            </ul>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search movies...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Amazing Movies</h1>
+            <p class="hero-subtitle">Watch the latest blockbusters and timeless classics</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary"><i class="fas fa-play"></i> Watch Now</button>
+                <button class="btn btn-secondary"><i class="fas fa-info-circle"></i> More Info</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Movies -->
+    <section class="movies-section" id="movies">
+        <h2 class="section-title">Featured Movies</h2>
+        <div class="movies-grid" id="moviesGrid">
+            <!-- Movie Card 1 -->
+            <div class="movie-card" data-genre="action">
+                <div class="movie-poster">
+                    <img src="https://via.placeholder.com/300x450/0066cc/ffffff?text=Action+Movie+1" alt="Movie 1">
+                    <div class="movie-overlay">
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Epic Action Adventure</h3>
+                    <div class="movie-meta">
+                        <span class="rating"><i class="fas fa-star"></i> 8.5</span>
+                        <span class="year">2024</span>
+                    </div>
+                    <p class="movie-genre">Action, Adventure</p>
+                </div>
+            </div>
+
+            <!-- Movie Card 2 -->
+            <div class="movie-card" data-genre="comedy">
+                <div class="movie-poster">
+                    <img src="https://via.placeholder.com/300x450/ff6b35/ffffff?text=Comedy+Movie+2" alt="Movie 2">
+                    <div class="movie-overlay">
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Laugh Out Loud</h3>
+                    <div class="movie-meta">
+                        <span class="rating"><i class="fas fa-star"></i> 7.8</span>
+                        <span class="year">2024</span>
+                    </div>
+                    <p class="movie-genre">Comedy, Romance</p>
+                </div>
+            </div>
+
+            <!-- Movie Card 3 -->
+            <div class="movie-card" data-genre="thriller">
+                <div class="movie-poster">
+                    <img src="https://via.placeholder.com/300x450/2e294e/ffffff?text=Thriller+Movie+3" alt="Movie 3">
+                    <div class="movie-overlay">
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Mystery Unveiled</h3>
+                    <div class="movie-meta">
+                        <span class="rating"><i class="fas fa-star"></i> 9.1</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <p class="movie-genre">Thriller, Mystery</p>
+                </div>
+            </div>
+
+            <!-- Movie Card 4 -->
+            <div class="movie-card" data-genre="sci-fi">
+                <div class="movie-poster">
+                    <img src="https://via.placeholder.com/300x450/1b998b/ffffff?text=SciFi+Movie+4" alt="Movie 4">
+                    <div class="movie-overlay">
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Future Worlds</h3>
+                    <div class="movie-meta">
+                        <span class="rating"><i class="fas fa-star"></i> 8.9</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <p class="movie-genre">Sci-Fi, Adventure</p>
+                </div>
+            </div>
+
+            <!-- Movie Card 5 -->
+            <div class="movie-card" data-genre="horror">
+                <div class="movie-poster">
+                    <img src="https://via.placeholder.com/300x450/c1121f/ffffff?text=Horror+Movie+5" alt="Movie 5">
+                    <div class="movie-overlay">
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Nightmare House</h3>
+                    <div class="movie-meta">
+                        <span class="rating"><i class="fas fa-star"></i> 7.4</span>
+                        <span class="year">2024</span>
+                    </div>
+                    <p class="movie-genre">Horror, Suspense</p>
+                </div>
+            </div>
+
+            <!-- Movie Card 6 -->
+            <div class="movie-card" data-genre="drama">
+                <div class="movie-poster">
+                    <img src="https://via.placeholder.com/300x450/8d5b4c/ffffff?text=Drama+Movie+6" alt="Movie 6">
+                    <div class="movie-overlay">
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Life Stories</h3>
+                    <div class="movie-meta">
+                        <span class="rating"><i class="fas fa-star"></i> 8.2</span>
+                        <span class="year">2024</span>
+                    </div>
+                    <p class="movie-genre">Drama, Biography</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending-section" id="trending">
+        <h2 class="section-title">Trending Now</h2>
+        <div class="trending-grid">
+            <div class="trending-card">
+                <img src="https://via.placeholder.com/400x200/ff6b6b/ffffff?text=Trending+1" alt="Trending 1">
+                <div class="trending-info">
+                    <h4>Blockbuster Hit</h4>
+                    <span class="trending-badge"><i class="fas fa-fire"></i> Trending #1</span>
+                </div>
+            </div>
+            <div class="trending-card">
+                <img src="https://via.placeholder.com/400x200/4ecdc4/ffffff?text=Trending+2" alt="Trending 2">
+                <div class="trending-info">
+                    <h4>Must Watch Thriller</h4>
+                    <span class="trending-badge"><i class="fas fa-fire"></i> Trending #2</span>
+                </div>
+            </div>
+            <div class="trending-card">
+                <img src="https://via.placeholder.com/400x200/95e1d3/ffffff?text=Trending+3" alt="Trending 3">
+                <div class="trending-info">
+                    <h4>Award Winner</h4>
+                    <span class="trending-badge"><i class="fas fa-fire"></i> Trending #3</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Genres Section -->
+    <section class="genres-section" id="genres">
+        <h2 class="section-title">Browse by Genre</h2>
+        <div class="genres-grid">
+            <div class="genre-card" data-filter="action">
+                <i class="fas fa-bolt"></i>
+                <h3>Action</h3>
+            </div>
+            <div class="genre-card" data-filter="comedy">
+                <i class="fas fa-laugh"></i>
+                <h3>Comedy</h3>
+            </div>
+            <div class="genre-card" data-filter="thriller">
+                <i class="fas fa-mask"></i>
+                <h3>Thriller</h3>
+            </div>
+            <div class="genre-card" data-filter="sci-fi">
+                <i class="fas fa-rocket"></i>
+                <h3>Sci-Fi</h3>
+            </div>
+            <div class="genre-card" data-filter="horror">
+                <i class="fas fa-ghost"></i>
+                <h3>Horror</h3>
+            </div>
+            <div class="genre-card" data-filter="drama">
+                <i class="fas fa-theater-masks"></i>
+                <h3>Drama</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-film"></i> MovieFlix</h3>
+                <p>Your ultimate destination for discovering and watching amazing movies.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#movies">Movies</a></li>
+                    <li><a href="#trending">Trending</a></li>
+                    <li><a href="#genres">Genres</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MovieFlix. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
